@@ -5,10 +5,13 @@
 [![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/IqbalRebel21/musecloe-octopusramen-20261226/reward.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
 
 A focused octopus chef in a hachimaki headband runs a busy ramen kitchen —
-all eight arms at once: lifting the pot lid, raising noodles with
-chopsticks, ladling broth, fanning the steam, serving a bowl, sprinkling
-spring onion, holding a halved egg and ringing the service bell, under
-noren curtains and warm paper lanterns.
+one huge poster subject, all eight arms at once around one steaming pot:
+chopsticks lifting a curtain of noodles, a ladle pouring broth, a halved
+egg, a shower of spring onion, a fan, a lifted pot lid, a serving bowl
+and the service bell, under noren curtains and warm paper lanterns.
+Round-2 iteration: bigger subject, thicker separated arms with oversized
+tools, higher contrast and a cleaner finish so the scene reads in a
+thumbnail at a glance.
 
 ## How it works
 
