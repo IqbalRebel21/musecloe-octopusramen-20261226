@@ -9,9 +9,10 @@ one huge poster subject, all eight arms at once around one steaming pot:
 chopsticks lifting a curtain of noodles, a ladle pouring broth, a halved
 egg, a shower of spring onion, a fan, a lifted pot lid, a serving bowl
 and the service bell, under noren curtains and warm paper lanterns.
-Round-2 iteration: bigger subject, thicker separated arms with oversized
-tools, higher contrast and a cleaner finish so the scene reads in a
-thumbnail at a glance.
+Final iteration: bright warm cream wall so the coral chef pops at
+thumbnail size, a tall round head, and all eight arms spread radially
+above the counter with oversized tools — the eight-arms joke reads in
+three seconds, one focus, no empty corners, no text.
 
 ## How it works
 
@@ -25,7 +26,7 @@ scene at 2048×2048, box-downsamples it and encodes a 1024×1024 PNG with
 
 ```sh
 python3 main.py            # writes /output/entry.png
-ENTRY_OUT=entry.png python3 main.py
+MAKEFUN_OUTPUT_DIR=. python3 main.py   # writes ./entry.png (judge path)
 ```
 
 ## License
